@@ -1,0 +1,5 @@
+{
+  "scripts": {
+    "start": "javac -encoding UTF-8 -d target/classes src/main/java/swt301/lab3/cart/ShoppingCart.java src/main/java/swt301/lab3/grade/GradeCalculator.java src/main/java/swt301/lab3/student/Student.java src/main/java/swt301/lab3/student/StudentManager.java src/main/java/swt301/lab3/Main.java && java -cp target/classes swt301.lab3.Main"
+  }
+}
